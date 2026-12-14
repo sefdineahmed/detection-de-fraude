@@ -1,6 +1,4 @@
-## Répertoire de Référence - Machine Learning
-
-### Description
+## Description
 
 Ce répertoire de référence est conçu pour offrir une vue d'ensemble exhaustive du domaine du machine learning. Il sert de guide complet pour les étudiants, les chercheurs, et les professionnels souhaitant comprendre et appliquer les techniques de machine learning à divers problèmes pratiques et théoriques.
 
